@@ -4,8 +4,8 @@
 
 Your `.env` file has:
 - ✅ EMAIL_SERVICE=gmail
-- ✅ EMAIL_USER=makwananayanp@gmail.com
-- ✅ EMAIL_PASSWORD=ftwk dyqb yfco wxgc (16-character app password)
+- ✅ EMAIL_USER=your-email@gmail.com
+- ✅ EMAIL_PASSWORD=your-16-char-app-password (16-character app password)
 - ✅ nodemailer installed (version 7.0.11)
 
 ## 🔍 Verification Steps
